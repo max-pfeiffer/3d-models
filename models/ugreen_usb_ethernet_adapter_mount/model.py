@@ -112,12 +112,14 @@ SLOT_BOTTOM = 2.0  # above the floor
 FRONT_WALL = 3.0
 # Where along the (assumed linear) taper the boot is SLOT_WIDTH wide
 STOP_OFFSET = BOOT_LENGTH * (ADAPTER_WIDTH - SLOT_WIDTH) / (ADAPTER_WIDTH - BOOT_TIP_DIAMETER)
+# Test print: the pocket was 3 mm too long, the adapter didn't reach the catch. Moves the front stop back.
+STOP_CORRECTION = 3.0
 
 # Derived positions along Y
 BACK_Y = HOLE_ALONG / 2 + EAR_RADIUS
 FRONT_Y = -BACK_Y
 PORT_FACE_Y = BACK_Y - CATCH_DEPTH - CATCH_MARGIN
-STOP_Y = PORT_FACE_Y - ADAPTER_LENGTH - STOP_OFFSET  # inner face of the front wall
+STOP_Y = PORT_FACE_Y - ADAPTER_LENGTH - STOP_OFFSET + STOP_CORRECTION  # inner face of the front wall
 
 # Fit test: short slice of the channel with one pair of ears
 FIT_TEST_LENGTH = 10.0

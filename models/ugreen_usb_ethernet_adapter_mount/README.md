@@ -69,6 +69,7 @@ Standard 2.5" drive bottom mounting pattern (SFF-8201), matches the caliper phot
 - In front of the front stop only the cable passes, so the floor there is open; the side strips remain.
 - Front stop: wall with a 20 mm U-slot for the cable. The strain relief stops against the slot sides.
   The stop position assumes a linear taper of the strain relief (`STOP_OFFSET` in `model.py`).
+  The first print came out 3 mm too long, so the stop sits 3 mm further back (`STOP_CORRECTION` in `model.py`).
 - Clip: 8 mm wide tongue in the floor at the back with a ramped catch behind the RJ45 face.
   To remove the adapter, push the tongue down from below and pull the adapter out to the back.
 
